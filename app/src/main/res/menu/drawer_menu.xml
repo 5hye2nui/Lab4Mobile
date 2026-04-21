@@ -1,0 +1,33 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/homeFragment"
+        android:title="@string/home" />
+
+    <item
+        android:id="@+id/coffeeFragment"
+        android:title="@string/coffee_shops" />
+
+    <item
+        android:id="@+id/parksFragment"
+        android:title="@string/parks" />
+
+    <item
+        android:id="@+id/restaurantsFragment"
+        android:title="@string/restaurants" />
+
+    <item
+        android:id="@+id/mallsFragment"
+        android:title="@string/malls" />
+
+    <item
+        android:id="@+id/kidsFragment"
+        android:title="@string/for_kids" />
+
+    <item
+        android:id="@+id/aboutFragment"
+        android:title="@string/about" />
+
+    <item
+        android:id="@+id/settingsFragment"
+        android:title="@string/settings" />
+</menu>

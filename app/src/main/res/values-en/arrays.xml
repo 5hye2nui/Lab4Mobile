@@ -1,0 +1,86 @@
+<resources>
+    <string-array name="coffee_titles">
+        <item>Tim Hortons</item>
+        <item>Second Cup</item>
+        <item>JJ Bean</item>
+        <item>Revolver</item>
+        <item>49th Parallel</item>
+    </string-array>
+    <string-array name="coffee_descriptions">
+        <item>Canada’s iconic coffee chain, famous for Timbits</item>
+        <item>Canadian specialty coffee since 1975</item>
+        <item>Vancouver-based roaster with cozy vibe</item>
+        <item>Trendy espresso bar in Gastown</item>
+        <item>Famous for waffles and cold brew</item>
+    </string-array>
+    <string-array name="parks_titles">
+        <item>Stanley Park</item>
+        <item>Banff National Park</item>
+        <item>Mont Royal Park</item>
+        <item>High Park</item>
+        <item>Jacques-Cartier</item>
+    </string-array>
+    <string-array name="parks_descriptions">
+        <item>Vancouver’s massive waterfront park</item>
+        <item>UNESCO World Heritage in Rockies</item>
+        <item>Montreal’s green mountain park</item>
+        <item>Toronto’s largest public park</item>
+        <item>Stunning glacial valley in Québec</item>
+    </string-array>
+    <string-array name="restaurants_titles">
+        <item>Canoe</item>
+        <item>Joe Beef</item>
+        <item>St. Lawrence</item>
+        <item>Pied à Terre</item>
+        <item>Edulis</item>
+    </string-array>
+    <string-array name="restaurants_descriptions">
+        <item>High-end Canadian cuisine, Toronto</item>
+        <item>Famous Montreal bistro</item>
+        <item>Northern Italian and seafood, Vancouver</item>
+        <item>French fine dining, Ottawa</item>
+        <item>Spanish-inspired, Toronto</item>
+    </string-array>
+    <string-array name="malls_titles">
+        <item>CF Toronto Eaton Centre</item>
+        <item>West Edmonton Mall</item>
+        <item>Metropolis at Metrotown</item>
+        <item>Carrefour Laval</item>
+        <item>Chinook Centre</item>
+    </string-array>
+    <string-array name="malls_descriptions">
+        <item>Massive downtown Toronto mall</item>
+        <item>One of the world’s largest malls</item>
+        <item>Burnaby’s biggest shopping centre</item>
+        <item>Large mall near Montreal</item>
+        <item>Top shopping destination in Calgary</item>
+    </string-array>
+    <string-array name="kids_titles">
+        <item>Canada’s Wonderland</item>
+        <item>Toronto Zoo</item>
+        <item>Telus Spark</item>
+        <item>Science World</item>
+        <item>Calgary Tower</item>
+    </string-array>
+    <string-array name="kids_descriptions">
+        <item>Massive amusement park in Ontario</item>
+        <item>One of the largest zoos in the world</item>
+        <item>Interactive science centre in Calgary</item>
+        <item>Iconic dome with hands-on exhibits, Vancouver</item>
+        <item>Family-friendly observation tower</item>
+    </string-array>
+    <string-array name="attractions_titles">
+        <item>Niagara Falls</item>
+        <item>Old Quebec</item>
+        <item>Parliament Hill</item>
+        <item>Peggy’s Cove</item>
+        <item>Royal Ontario Museum</item>
+    </string-array>
+    <string-array name="attractions_descriptions">
+        <item>World-famous waterfalls</item>
+        <item>UNESCO historic district</item>
+        <item>Ottawa’s Gothic Revival landmark</item>
+        <item>Picturesque lighthouse in Nova Scotia</item>
+        <item>Canada’s largest museum</item>
+    </string-array>
+</resources>
