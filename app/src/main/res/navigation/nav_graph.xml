@@ -1,0 +1,53 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.example.lab4mobile.ui.home.HomeFragment"
+        android:label="@string/home" />
+
+    <fragment
+        android:id="@+id/coffeeFragment"
+        android:name="com.example.lab4mobile.ui.coffee.CoffeeFragment"
+        android:label="@string/coffee_shops" />
+
+    <fragment
+        android:id="@+id/parksFragment"
+        android:name="com.example.lab4mobile.ui.parks.ParksFragment"
+        android:label="@string/parks" />
+
+    <fragment
+        android:id="@+id/restaurantsFragment"
+        android:name="com.example.lab4mobile.ui.restaurants.RestaurantsFragment"
+        android:label="@string/restaurants" />
+
+    <fragment
+        android:id="@+id/mallsFragment"
+        android:name="com.example.lab4mobile.ui.malls.MallsFragment"
+        android:label="@string/malls" />
+
+    <fragment
+        android:id="@+id/kidsFragment"
+        android:name="com.example.lab4mobile.ui.kids.KidsFragment"
+        android:label="@string/for_kids" />
+
+    <fragment
+        android:id="@+id/detailFragment"
+        android:name="com.example.lab4mobile.ui.detail.DetailFragment"
+        android:label="@string/details">
+        <argument android:name="category" app:argType="string"/>
+        <argument android:name="placeId" app:argType="integer"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/aboutFragment"
+        android:name="com.example.lab4mobile.ui.about.AboutFragment"
+        android:label="@string/about" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.lab4mobile.ui.settings.SettingsFragment"
+        android:label="@string/settings" />
+
+</navigation>

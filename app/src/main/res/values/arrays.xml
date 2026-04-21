@@ -1,0 +1,86 @@
+<resources>
+    <string-array name="coffee_titles">
+        <item>Тим Хортонс</item>
+        <item>Секонд Кап</item>
+        <item>Джей Джей Бин</item>
+        <item>Револьвер</item>
+        <item>49-я Параллель</item>
+    </string-array>
+    <string-array name="coffee_descriptions">
+        <item>Легендарная канадская сеть, знаменитая пончиками Timbits</item>
+        <item>Канадский спешелти кофе с 1975 года</item>
+        <item>Ванкуверская обжарка с уютной атмосферой</item>
+        <item>Модная эспрессо-бар в Гастауне</item>
+        <item>Знаменита вафлями и холодным кофе</item>
+    </string-array>
+    <string-array name="parks_titles">
+        <item>Парк Стэнли</item>
+        <item>Национальный парк Банф</item>
+        <item>Парк Мон-Руаяль</item>
+        <item>Хай-Парк</item>
+        <item>Жак-Картье</item>
+    </string-array>
+    <string-array name="parks_descriptions">
+        <item>Огромный парк на набережной Ванкувера</item>
+        <item>Объект Всемирного наследия в Скалистых горах</item>
+        <item>Зелёный холм Монреаля</item>
+        <item>Крупнейший парк Торонто</item>
+        <item>Потрясающая ледниковая долина в Квебеке</item>
+    </string-array>
+    <string-array name="restaurants_titles">
+        <item>Каноэ</item>
+        <item>Джо Биф</item>
+        <item>Сент-Лоуренс</item>
+        <item>Пье-а-Тер</item>
+        <item>Эдулис</item>
+    </string-array>
+    <string-array name="restaurants_descriptions">
+        <item>Высокая канадская кухня, Торонто</item>
+        <item>Знаменитый монреальский бистро</item>
+        <item>Северная итальянская и морепродукты, Ванкувер</item>
+        <item>Французская высокая кухня, Оттава</item>
+        <item>Вдохновение Испанией, Торонто</item>
+    </string-array>
+    <string-array name="malls_titles">
+        <item>Итон-центр</item>
+        <item>Вест Эдмонтон Молл</item>
+        <item>Метрополис в Метротауне</item>
+        <item>Карфур Лаваль</item>
+        <item>Чинук-центр</item>
+    </string-array>
+    <string-array name="malls_descriptions">
+        <item>Огромный торговый центр в центре Торонто</item>
+        <item>Один из крупнейших ТЦ в мире</item>
+        <item>Крупнейший ТЦ Бернаби</item>
+        <item>Большой ТЦ под Монреалем</item>
+        <item>Лучший шопинг в Калгари</item>
+    </string-array>
+    <string-array name="kids_titles">
+        <item>Канада\'с Вондерленд</item>
+        <item>Торонтский зоопарк</item>
+        <item>Телус Спарк</item>
+        <item>Мир науки</item>
+        <item>Калгарийская башня</item>
+    </string-array>
+    <string-array name="kids_descriptions">
+        <item>Огромный парк аттракционов в Онтарио</item>
+        <item>Один из крупнейших зоопарков мира</item>
+        <item>Интерактивный научный центр в Калгари</item>
+        <item>Купол с интерактивными экспонатами, Ванкувер</item>
+        <item>Смотровая башня для всей семьи</item>
+    </string-array>
+    <string-array name="attractions_titles">
+        <item>Ниагарский водопад</item>
+        <item>Старый Квебек</item>
+        <item>Парламентский холм</item>
+        <item>Пегги\'с Коув</item>
+        <item>Королевский музей Онтарио</item>
+    </string-array>
+    <string-array name="attractions_descriptions">
+        <item>Всемирно известные водопады</item>
+        <item>Исторический район ЮНЕСКО</item>
+        <item>Оттавская неоготическая достопримечательность</item>
+        <item>Живописный маяк в Новой Шотландии</item>
+        <item>Крупнейший музей Канады</item>
+    </string-array>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_home">Главная</string>
+    <string name="menu_coffee">Кофе</string>
+    <string name="menu_food">Еда</string>
+    <string name="menu_kids">Детям</string>
+    <string name="menu_about">О нас</string>
+    <string name="menu_coffee_shops">Кофейни</string>
+    <string name="menu_parks">Парки</string>
+    <string name="menu_restaurants">Рестораны</string>
+    <string name="menu_malls">Торговые центры</string>
+    <string name="menu_for_kids">Для детей</string>
+    <string name="menu_settings">Настройки</string>
+</resources>
